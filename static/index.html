@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Fileader</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        body {
+            height: 100vh;
+            background: linear-gradient(135deg, #1e3c72, #2a5298);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .container {
+            background: white;
+            width: 400px;
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 15px 40px rgba(0,0,0,0.2);
+            text-align: center;
+        }
+
+        h1 {
+            margin-bottom: 20px;
+            color: #1e3c72;
+        }
+
+        .card {
+            margin: 15px 0;
+        }
+
+        .card h3 {
+            margin-bottom: 8px;
+            font-size: 16px;
+            color: #444;
+        }
+
+        .btn {
+            display: block;
+            text-decoration: none;
+            background: #2a5298;
+            color: white;
+            padding: 10px;
+            border-radius: 6px;
+            transition: 0.3s;
+            font-weight: bold;
+        }
+
+        .btn:hover {
+            background: #1e3c72;
+            transform: scale(1.05);
+        }
+
+        footer {
+            margin-top: 20px;
+            font-size: 12px;
+            color: #777;
+        }
+
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <h1>Utility Dashboard</h1>
+
+        <div class="card">
+            <h3>📄 View File</h3>
+            <a class="btn" href="http://localhost:8000/file_reader.html">
+                Open File Reader
+            </a>
+        </div>
+
+        <div class="card">
+            <h3>⬇ Download File</h3>
+            <a class="btn" href="http://localhost:8000/file_downloader.html">
+                Open File Downloader
+            </a>
+        </div>
+
+        <div class="card">
+            <h3>🔌 Check Single Port</h3>
+            <a class="btn" href="http://localhost:8000/port.html">
+                Check Port Status
+            </a>
+        </div>
+
+        <div class="card">
+            <h3>📡 Scan Port Range</h3>
+            <a class="btn" href="http://localhost:8000/port_range_checker.html">
+                Scan Ports
+            </a>
+        </div>
+
+        <footer>
+            Localhost Network Toolkit
+        </footer>
+    </div>
+
+</body>
+</html>
